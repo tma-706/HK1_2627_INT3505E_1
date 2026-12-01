@@ -40,3 +40,7 @@ ghcr.io/<owner>/<repo>-session-10-api:<git-sha>
 ## Bài 2
 
 API auth + CRUD và hướng dẫn chạy nằm trong [`lab2/README.md`](lab2/README.md).
+
+## Bài 3
+
+Prometheus, Grafana, dashboard RED và alert rule nằm trong [`lab3/README.md`](lab3/README.md).

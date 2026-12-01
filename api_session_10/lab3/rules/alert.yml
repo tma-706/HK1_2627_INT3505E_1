@@ -1,0 +1,11 @@
+groups:
+  - name: flask-api-red
+    rules:
+      - alert: ApiP95High
+        expr: histogram_quantile(0.95, sum by (le) (rate(flask_http_request_duration_seconds_bucket{job="flask-api"}[1m]))) > 0.5
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: Flask API p95 latency exceeded 0.5 seconds
+          description: The 1-minute request latency p95 has stayed above 0.5 seconds for 1 minute.

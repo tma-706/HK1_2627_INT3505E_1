@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+*.md
+grafana/
+rules/
+prometheus.yml
+compose.yml
+dashboard.png
