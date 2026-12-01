@@ -1,2 +1,3 @@
 -r requirements.txt
+-r lab2/requirements.txt
 pytest>=8,<10

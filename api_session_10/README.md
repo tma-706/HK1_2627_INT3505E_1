@@ -36,3 +36,7 @@ ghcr.io/<owner>/<repo>-session-10-api:<git-sha>
 ```
 
 `workflow_dispatch` cho phép chạy thủ công để kiểm tra, nhưng không publish image. Workflow dùng `GITHUB_TOKEN` và quyền `packages: write`, không cần thêm token riêng. Nếu repo đã có package GHCR trùng tên với quyền truy cập riêng, cần cấp quyền Actions của repo cho package đó.
+
+## Bài 2
+
+API auth + CRUD và hướng dẫn chạy nằm trong [`lab2/README.md`](lab2/README.md).

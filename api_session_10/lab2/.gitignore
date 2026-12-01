@@ -1,0 +1,6 @@
+lab2.db
+*.db
+login.json
+invalid.json
+valid.json
+wrong.json
